@@ -9,7 +9,7 @@ export default function Home() {
     <div className="min-h-screen bg-gray-900 text-white flex flex-col">
       <nav className="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
         <ul className="flex gap-8 text-sm font-medium">
-          {["Contact", "Education", "Hobbies"].map((item) => (
+          {["Contact", "Education", "Hobbies","Favorite"].map((item) => (
             <li key={item} className="hover:text-blue-500 cursor-pointer">
                <Link href={`/${item.toLowerCase()}`}>
                  {item}
@@ -35,7 +35,7 @@ export default function Home() {
           <h1 className="text-5xl font-extrabold mb-4">
             I am Greg Philip Prado
           </h1>
-          <p className="text-lg text-gray-300 mb-8">
+          <p className="text-lg italic text-gray-300 mb-8">
             I’m Greg, BSIT Student in Naga College Foundation Inc.
           </p>
           <Link href="/about">

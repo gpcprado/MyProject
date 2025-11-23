@@ -12,9 +12,8 @@ export default function Education() {
         <div className="flex flex-col md:flex-row items-center bg-gray-800 rounded-xl shadow-xl p-8 gap-8">
           <div className="flex-1">
             <h2 className="text-2xl font-semibold mb-2">TVL - Computer System Servicing</h2>
-            <p className="text-gray-300 italic mb-1">Sta Lutgarda National High School — 2023 - 2024</p>
-            <p className="text-gray-300 italic mb-1">- With Honor</p>
-            <p className="text-gray-300 italic mb-1">- Outstanding performance in work immersion</p>
+            <p className="text-gray-300 italic italic mb-1">Sta Lutgarda National High School — 2023 - 2024</p>
+
 
             <h2 className="text-2xl font-semibold mb-2">High School Diploma</h2>
             <p className="text-gray-300 italic mb-1">Sta Lutgarda National High School — 2023 - 2024</p>

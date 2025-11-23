@@ -9,10 +9,7 @@ export default function Education() {
         
         <div className="flex flex-col md:flex-row items-center bg-gray-800 rounded-xl shadow-xl p-8 gap-8">
           <div className="flex-1">
-            <h2 className="text-2xl font-semibold mb-2">Basketball</h2>
-            <p className="text-gray-300 italic mb-1">- InterColor BasketballLeague 2023 and 2025 - Mhytical 5</p>
-            <p className="text-gray-300 italic mb-1">- Pandan Inter Baranggay Junior Player</p>
-            <p className="text-gray-300 italic mb-1">- Intramurals CCS Basketball Player</p>
+            <h2 className="text-5xl font-extrabold mb-2">Basketball</h2>
           </div>
           <div className="flex-1 relative w-full h-64 md:h-72">
             <Image
@@ -26,7 +23,7 @@ export default function Education() {
         </div>
         <div className="flex flex-col md:flex-row items-center bg-gray-800 rounded-xl shadow-xl p-8 gap-8">
           <div className="flex-1">
-            <h2 className="text-3xl font-semibold mb-2">Gaming</h2>
+            <h2 className="text-3xl font-extrabold mb-2">Gaming</h2>
             <p className="text-gray-300 italic mb-1">- Call Of Duty</p>
             <p className="text-gray-300 italic mb-1">- Honor Of Kings</p>
             <p className="text-gray-300 italic mb-1">- BloodStrike</p>
